@@ -2,6 +2,5 @@
 
 
 
-\# ema ziom bbbb
+zmienioneWNOtatniku
 
-do pull zmodyfikowane
